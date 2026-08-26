@@ -2,7 +2,7 @@
 
 ## About Me 🙂
 - *💻 IT Manager & Backend Engineer | 🎓 CS Postgrad @ Cairo Univ.
- **Software developer**
+-  **Software developer**
 - ***Open-source** enthusiast*
 - ***Trying** and **exploring** new stuff*
 #### Checkout my [bio.link](https://epro.gleeze.com/)) profile for more details.
